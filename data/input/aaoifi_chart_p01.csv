@@ -1,0 +1,348 @@
+Account Name,Parent Account,Account Number,Parent Account Number,Is Group,Account Type,Root Type,Account Currency,Shariah Tag,Statements,Contra
+Assets,,10000,,1,,Asset,USD,,,0
+Cash and Balances,Assets,11000,10000,1,,Asset,USD,,,0
+Cash in Hand,Cash and Balances,11100,11000,0,Cash,Asset,USD,Not Applicable,S1|S3,0
+Petty Cash,Cash and Balances,11110,11000,0,Cash,Asset,USD,Not Applicable,S1|S3,0
+Cash in ATMs,Cash and Balances,11120,11000,0,Cash,Asset,USD,Not Applicable,S1|S3,0
+Cash in Transit,Cash and Balances,11130,11000,0,Cash,Asset,USD,Not Applicable,S1|S3,0
+Cash in Foreign Currency,Cash and Balances,11140,11000,0,Cash,Asset,USD,Not Applicable,S1|S3,0
+Balances with Central Bank,Cash and Balances,11200,11000,0,Bank,Asset,USD,Not Applicable,S1|S3,0
+Statutory Reserve Balance with Central Bank,Cash and Balances,11210,11000,0,Bank,Asset,USD,Not Applicable,S1|S3,0
+Central Bank Current Account - Foreign Currency,Cash and Balances,11220,11000,0,Bank,Asset,USD,Not Applicable,S1|S3,0
+Balances with Banks,Cash and Balances,11300,11000,0,Bank,Asset,USD,Not Applicable,S1|S3,0
+Balances with Banks - Foreign Currency,Cash and Balances,11310,11000,0,Bank,Asset,USD,Not Applicable,S1|S3,0
+Nostro Accounts,Cash and Balances,11330,11000,0,Bank,Asset,USD,Not Applicable,S1|S3,0
+Items in Course of Collection,Cash and Balances,11340,11000,0,,Asset,USD,Not Applicable,S1,0
+Clearing House Balances,Cash and Balances,11350,11000,0,,Asset,USD,Not Applicable,S1,0
+Financing Assets,Assets,12000,10000,1,,Asset,USD,,,0
+Murabaha Receivables,Financing Assets,12100,12000,0,,Asset,USD,Compliant,S1,0
+Deferred Profit on Murabaha,Financing Assets,12150,12000,0,,Asset,USD,Compliant,S1,1
+Suspended Profit on Non-Performing Murabaha,Financing Assets,12160,12000,0,,Asset,USD,Compliant,S1,1
+Ijarah Assets,Financing Assets,12200,12000,0,,Asset,USD,Compliant,S1,0
+Ijarah Muntahia Bittamleek Assets,Financing Assets,12210,12000,0,,Asset,USD,Compliant,S1,0
+Ijarah Assets Available for Lease,Financing Assets,12220,12000,0,,Asset,USD,Compliant,S1,0
+Accumulated Depreciation on Ijarah Assets,Financing Assets,12250,12000,0,Accumulated Depreciation,Asset,USD,Compliant,S1,1
+Ijarah Rental Receivables,Financing Assets,12260,12000,0,,Asset,USD,Compliant,S1,0
+Suspended Rental on Non-Performing Ijarah,Financing Assets,12270,12000,0,,Asset,USD,Compliant,S1,1
+Istisna Work in Progress,Financing Assets,12300,12000,0,,Asset,USD,Compliant,S1,0
+Istisna Receivables,Financing Assets,12310,12000,0,,Asset,USD,Compliant,S1,0
+Deferred Profit on Istisna,Financing Assets,12330,12000,0,,Asset,USD,Compliant,S1,1
+Qard Hasan Receivables,Financing Assets,12400,12000,0,,Asset,USD,Compliant,S1,0
+Qard Hasan - Staff,Financing Assets,12410,12000,0,,Asset,USD,Compliant,S1,0
+Qard Hasan - Customers,Financing Assets,12420,12000,0,,Asset,USD,Compliant,S1,0
+Diminishing Musharakah Financing,Financing Assets,12600,12000,1,,Asset,USD,,,0
+Diminishing Musharakah - Retail,Diminishing Musharakah Financing,12610,12600,0,,Asset,USD,Compliant,S1,0
+Diminishing Musharakah - Corporate,Diminishing Musharakah Financing,12620,12600,0,,Asset,USD,Compliant,S1,0
+Diminishing Musharakah - Real Estate,Diminishing Musharakah Financing,12630,12600,0,,Asset,USD,Compliant,S1,0
+Salam Financing,Financing Assets,12700,12000,1,,Asset,USD,,,0
+Salam Receivables - Agricultural,Salam Financing,12710,12700,0,,Asset,USD,Compliant,S1,0
+Salam Receivables - Commodities,Salam Financing,12720,12700,0,,Asset,USD,Compliant,S1,0
+Salam Commodities Awaiting Delivery,Salam Financing,12730,12700,0,,Asset,USD,Compliant,S1,0
+Musharakah and Mudarabah Financing,Financing Assets,12800,12000,1,,Asset,USD,,,0
+Musharakah Financing - Corporate,Musharakah and Mudarabah Financing,12810,12800,0,,Asset,USD,Compliant,S1,0
+Mudarabah Financing - Corporate,Musharakah and Mudarabah Financing,12820,12800,0,,Asset,USD,Compliant,S1,0
+Running Musharakah - Working Capital,Musharakah and Mudarabah Financing,12830,12800,0,,Asset,USD,Compliant,S1,0
+Allowance for Financing Losses,Financing Assets,12900,12000,0,,Asset,USD,Compliant,S1,1
+Allowance for Performing Financing,Financing Assets,12910,12000,0,,Asset,USD,Compliant,S1,1
+Allowance for Non-Performing Financing,Financing Assets,12920,12000,0,,Asset,USD,Compliant,S1,1
+Allowance for Ijarah Rental Receivables,Financing Assets,12930,12000,0,,Asset,USD,Compliant,S1,1
+Receivables,Assets,13000,10000,1,,Asset,USD,,,0
+Other Receivables,Receivables,13100,13000,0,Receivable,Asset,USD,Not Applicable,S1,0
+Inter-Branch Receivables,Receivables,13110,13000,0,,Asset,USD,Not Applicable,S1,0
+Profit Receivable on Investments,Receivables,13120,13000,0,,Asset,USD,Compliant,S1,0
+Fees and Commission Receivable,Receivables,13130,13000,0,,Asset,USD,Not Applicable,S1,0
+Staff Receivables,Receivables,13140,13000,0,,Asset,USD,Not Applicable,S1,0
+Advances to Suppliers,Receivables,13150,13000,0,,Asset,USD,Not Applicable,S1,0
+Receivables from Related Parties,Receivables,13160,13000,0,,Asset,USD,Not Applicable,S1,0
+Prepaid Customer Settlements,Receivables,13170,13000,0,,Asset,USD,Not Applicable,S1,0
+Sundry Debtors,Receivables,13180,13000,0,,Asset,USD,Not Applicable,S1,0
+Suspense Account,Receivables,13190,13000,0,,Asset,USD,Not Applicable,S1,0
+Commodities,Assets,14000,10000,1,,Asset,USD,,,0
+Commodities Held for Sale,Commodities,14100,14000,0,Stock,Asset,USD,Compliant,S1,0
+Commodities Purchased for Murabaha,Commodities,14110,14000,0,Stock,Asset,USD,Compliant,S1,0
+Commodities Purchased for Salam,Commodities,14120,14000,0,Stock,Asset,USD,Compliant,S1,0
+Commodities in Transit,Commodities,14130,14000,0,,Asset,USD,Compliant,S1,0
+Commodity Purchases Clearing,Commodities,14140,14000,0,,Asset,USD,Compliant,S1,0
+Precious Metals Held,Commodities,14150,14000,0,Stock,Asset,USD,Compliant,S1,0
+Investments,Assets,15000,10000,1,,Asset,USD,,,0
+Sukuk Investments,Investments,15100,15000,0,,Asset,USD,Compliant,S1,0
+Musharakah Investments,Investments,15200,15000,0,,Asset,USD,Compliant,S1,0
+Mudarabah Investments,Investments,15300,15000,0,,Asset,USD,Compliant,S1,0
+Sukuk Portfolio,Investments,15400,15000,1,,Asset,USD,,,0
+Sukuk at Amortised Cost,Sukuk Portfolio,15410,15400,0,,Asset,USD,Compliant,S1,0
+Sukuk at Fair Value through Equity,Sukuk Portfolio,15420,15400,0,,Asset,USD,Compliant,S1,0
+Sukuk at Fair Value through Income,Sukuk Portfolio,15430,15400,0,,Asset,USD,Compliant,S1,0
+Government Sukuk,Sukuk Portfolio,15440,15400,0,,Asset,USD,Compliant,S1,0
+Corporate Sukuk,Sukuk Portfolio,15450,15400,0,,Asset,USD,Compliant,S1,0
+Equity Investments,Investments,15500,15000,1,,Asset,USD,,,0
+Quoted Equity Investments,Equity Investments,15510,15500,0,,Asset,USD,Compliant,S1,0
+Unquoted Equity Investments,Equity Investments,15520,15500,0,,Asset,USD,Compliant,S1,0
+Investments in Subsidiaries,Equity Investments,15530,15500,0,,Asset,USD,Compliant,S1,0
+Investments in Associates,Equity Investments,15540,15500,0,,Asset,USD,Compliant,S1,0
+Investment Property,Equity Investments,15550,15500,0,,Asset,USD,Compliant,S1,0
+Impairment Allowance on Investments,Equity Investments,15560,15500,0,,Asset,USD,Compliant,S1,1
+Placements with Financial Institutions,Investments,15600,15000,1,,Asset,USD,,,0
+Wakalah Placements with Banks,Placements with Financial Institutions,15610,15600,0,,Asset,USD,Compliant,S1,0
+Commodity Murabaha Placements with Banks,Placements with Financial Institutions,15620,15600,0,,Asset,USD,Compliant,S1,0
+Mudarabah Placements with Banks,Placements with Financial Institutions,15630,15600,0,,Asset,USD,Compliant,S1,0
+Other Investments,Investments,15700,15000,1,,Asset,USD,,,0
+Investments in Islamic Funds,Other Investments,15710,15700,0,,Asset,USD,Compliant,S1,0
+Investment in Real Estate Funds,Other Investments,15720,15700,0,,Asset,USD,Compliant,S1,0
+Fixed Assets,Assets,16000,10000,1,,Asset,USD,,,0
+Premises and Equipment,Fixed Assets,16100,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Land,Fixed Assets,16110,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Buildings,Fixed Assets,16120,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Furniture and Fixtures,Fixed Assets,16130,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Computer Equipment,Fixed Assets,16140,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Accumulated Depreciation on Premises,Fixed Assets,16150,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Accumulated Depreciation on Buildings,Fixed Assets,16151,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Accumulated Depreciation on Furniture and Fixtures,Fixed Assets,16152,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Accumulated Depreciation on Computer Equipment,Fixed Assets,16153,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Accumulated Depreciation on Vehicles,Fixed Assets,16154,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Accumulated Depreciation on Leasehold Improvements,Fixed Assets,16155,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Accumulated Amortisation on Intangibles,Fixed Assets,16156,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Impairment Allowance on Premises,Fixed Assets,16157,16000,0,,Asset,USD,Not Applicable,S1,1
+Vehicles,Fixed Assets,16160,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Leasehold Improvements,Fixed Assets,16170,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Capital Work in Progress,Fixed Assets,16180,16000,0,,Asset,USD,Not Applicable,S1,0
+Intangible Assets - Software,Fixed Assets,16190,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Right-of-Use Assets - Branches,Fixed Assets,16210,16000,0,,Asset,USD,Not Applicable,S1,0
+Accumulated Amortisation on Right-of-Use Assets,Fixed Assets,16250,16000,0,,Asset,USD,Not Applicable,S1,1
+Other Assets,Assets,17000,10000,1,,Asset,USD,,,0
+Prepayments,Other Assets,17100,17000,0,,Asset,USD,Not Applicable,S1,0
+Prepaid Rent,Other Assets,17110,17000,0,,Asset,USD,Not Applicable,S1,0
+Prepaid Takaful Contributions,Other Assets,17120,17000,0,,Asset,USD,Not Applicable,S1,0
+Advance Tax,Other Assets,17130,17000,0,,Asset,USD,Not Applicable,S1,0
+Deposits and Guarantees Paid,Other Assets,17140,17000,0,,Asset,USD,Not Applicable,S1,0
+Stationery Stock,Other Assets,17150,17000,0,,Asset,USD,Not Applicable,S1,0
+Assets Acquired in Settlement of Financing,Other Assets,17160,17000,0,,Asset,USD,Not Applicable,S1,0
+Deferred Tax Asset,Other Assets,17170,17000,0,,Asset,USD,Not Applicable,S1,0
+Other Miscellaneous Assets,Other Assets,17190,17000,0,,Asset,USD,Not Applicable,S1,0
+Liabilities,,20000,,1,,Liability,USD,,,0
+Current Accounts and Payables,Liabilities,21000,20000,1,,Liability,USD,,,0
+Customer Current Accounts,Current Accounts and Payables,21100,21000,0,,Liability,USD,Not Applicable,S1,0
+Current Accounts - Individuals,Current Accounts and Payables,21110,21000,0,,Liability,USD,Not Applicable,S1,0
+Current Accounts - Corporate,Current Accounts and Payables,21120,21000,0,,Liability,USD,Not Applicable,S1,0
+Current Accounts - Foreign Currency,Current Accounts and Payables,21130,21000,0,,Liability,USD,Not Applicable,S1,0
+Wadiah Savings Accounts,Current Accounts and Payables,21140,21000,0,,Liability,USD,Compliant,S1,0
+Margin and Collateral Deposits,Current Accounts and Payables,21150,21000,0,,Liability,USD,Not Applicable,S1,0
+Customer Security Deposits on Financing,Current Accounts and Payables,21160,21000,0,,Liability,USD,Not Applicable,S1,0
+Unclaimed Balances,Current Accounts and Payables,21170,21000,0,,Liability,USD,Not Applicable,S1,0
+Cashier Orders and Pay Orders Payable,Current Accounts and Payables,21180,21000,0,,Liability,USD,Not Applicable,S1,0
+Remittances Payable,Current Accounts and Payables,21190,21000,0,,Liability,USD,Not Applicable,S1,0
+Trade Payables,Current Accounts and Payables,21200,21000,0,Payable,Liability,USD,Not Applicable,S1,0
+Staff Payables,Current Accounts and Payables,21210,21000,0,,Liability,USD,Not Applicable,S1,0
+Payables for Commodity Purchases,Current Accounts and Payables,21220,21000,0,,Liability,USD,Not Applicable,S1,0
+Istisna Supplier Payables,Current Accounts and Payables,21230,21000,0,,Liability,USD,Not Applicable,S1,0
+Duties and Taxes Payable,Current Accounts and Payables,21300,21000,0,Tax,Liability,USD,Not Applicable,S1,0
+Withholding Tax Payable,Current Accounts and Payables,21310,21000,0,Tax,Liability,USD,Not Applicable,S1,0
+Sales Tax Payable,Current Accounts and Payables,21320,21000,0,Tax,Liability,USD,Not Applicable,S1,0
+Payroll Taxes Payable,Current Accounts and Payables,21330,21000,0,Tax,Liability,USD,Not Applicable,S1,0
+Accrued Expenses,Current Accounts and Payables,21400,21000,0,,Liability,USD,Not Applicable,S1,0
+Accrued Salaries,Current Accounts and Payables,21410,21000,0,,Liability,USD,Not Applicable,S1,0
+Accrued Bonus,Current Accounts and Payables,21420,21000,0,,Liability,USD,Not Applicable,S1,0
+Accrued Utilities,Current Accounts and Payables,21430,21000,0,,Liability,USD,Not Applicable,S1,0
+Accrued Audit Fees,Current Accounts and Payables,21440,21000,0,,Liability,USD,Not Applicable,S1,0
+Due to Financial Institutions,Liabilities,22000,20000,1,,Liability,USD,,,0
+Due to Banks,Due to Financial Institutions,22100,22000,0,,Liability,USD,Not Applicable,S1,0
+Due to Banks - Foreign Currency,Due to Financial Institutions,22110,22000,0,,Liability,USD,Not Applicable,S1,0
+Wakalah Funding from Banks,Due to Financial Institutions,22210,22000,0,,Liability,USD,Compliant,S1,0
+Commodity Murabaha Funding from Banks,Due to Financial Institutions,22220,22000,0,,Liability,USD,Compliant,S1,0
+Due to Central Bank - Islamic Liquidity Facility,Due to Financial Institutions,22230,22000,0,,Liability,USD,Compliant,S1,0
+Sukuk Issued,Due to Financial Institutions,22300,22000,1,,Liability,USD,,,0
+Sukuk Payable - Senior,Sukuk Issued,22310,22300,0,,Liability,USD,Compliant,S1,0
+Sukuk Payable - Subordinated,Sukuk Issued,22320,22300,0,,Liability,USD,Compliant,S1,0
+Provisions and Zakah,Liabilities,23000,20000,1,,Liability,USD,,,0
+Provision for Taxation,Provisions and Zakah,23100,23000,0,,Liability,USD,Not Applicable,S1,0
+Zakah Payable,Provisions and Zakah,23200,23000,0,,Liability,USD,Not Applicable,S1,0
+Provision for Staff Gratuity,Provisions and Zakah,23310,23000,0,,Liability,USD,Not Applicable,S1,0
+Provision for Litigation,Provisions and Zakah,23320,23000,0,,Liability,USD,Not Applicable,S1,0
+Provision for Financing Commitments,Provisions and Zakah,23330,23000,0,,Liability,USD,Not Applicable,S1,0
+Provision for Restructuring,Provisions and Zakah,23340,23000,0,,Liability,USD,Not Applicable,S1,0
+Deferred Tax Liability,Provisions and Zakah,23350,23000,0,,Liability,USD,Not Applicable,S1,0
+Unearned Fee Income,Provisions and Zakah,23360,23000,0,,Liability,USD,Not Applicable,S1,0
+Lease Liabilities,Liabilities,24000,20000,1,,Liability,USD,,,0
+Ijarah Payable - Premises,Lease Liabilities,24100,24000,0,,Liability,USD,Compliant,S1,0
+Ijarah Payable - Equipment,Lease Liabilities,24200,24000,0,,Liability,USD,Compliant,S1,0
+Unrestricted Investment Accounts,,30000,,1,,Equity,USD,,,0
+Investment Account Holders,Unrestricted Investment Accounts,31000,30000,1,,Equity,USD,,,0
+Unrestricted Investment Accounts Funds,Investment Account Holders,31100,31000,0,,Equity,USD,Compliant,S1,0
+Mudarabah Savings Accounts - Unrestricted,Investment Account Holders,31110,31000,0,,Equity,USD,Compliant,S1,0
+Mudarabah Term Accounts - 3 Months,Investment Account Holders,31120,31000,0,,Equity,USD,Compliant,S1,0
+Mudarabah Term Accounts - 6 Months,Investment Account Holders,31130,31000,0,,Equity,USD,Compliant,S1,0
+Mudarabah Term Accounts - 12 Months,Investment Account Holders,31140,31000,0,,Equity,USD,Compliant,S1,0
+Mudarabah Term Accounts - 36 Months and Above,Investment Account Holders,31150,31000,0,,Equity,USD,Compliant,S1,0
+Wakalah Investment Accounts - Unrestricted,Investment Account Holders,31160,31000,0,,Equity,USD,Compliant,S1,0
+Corporate Mudarabah Pool Accounts,Investment Account Holders,31170,31000,0,,Equity,USD,Compliant,S1,0
+Investment Accounts - Foreign Currency,Investment Account Holders,31180,31000,0,,Equity,USD,Compliant,S1,0
+Profit Payable to Investment Account Holders,Unrestricted Investment Accounts,31200,30000,1,,Equity,USD,,,0
+Accrued Profit Payable to Investment Account Holders,Profit Payable to Investment Account Holders,31210,31200,0,,Equity,USD,Compliant,S1,0
+Unclaimed Profit of Investment Account Holders,Profit Payable to Investment Account Holders,31220,31200,0,,Equity,USD,Compliant,S1,0
+Investment Reserves,Unrestricted Investment Accounts,32000,30000,1,,Equity,USD,,,0
+Profit Equalisation Reserve,Investment Reserves,32100,32000,0,,Equity,USD,Compliant,S1,0
+Investment Risk Reserve,Investment Reserves,32200,32000,0,,Equity,USD,Compliant,S1,0
+Investment Account Holders Share of Fair Value Reserve,Investment Reserves,32300,32000,0,,Equity,USD,Compliant,S1,0
+Investment Account Holders Share of Impairment Reserve,Investment Reserves,32400,32000,0,,Equity,USD,Compliant,S1,0
+Owners Equity,,40000,,1,,Equity,USD,,,0
+Share Capital,Owners Equity,41000,40000,1,,Equity,USD,,,0
+Paid-up Capital,Share Capital,41100,41000,0,Equity,Equity,USD,Not Applicable,S1|S4,0
+Share Premium,Share Capital,41200,41000,0,,Equity,USD,Not Applicable,S1|S4,0
+Treasury Shares,Share Capital,41300,41000,0,,Equity,USD,Not Applicable,S1|S4,0
+Share Application Money,Share Capital,41400,41000,0,,Equity,USD,Not Applicable,S1|S4,0
+Reserves and Retained Earnings,Owners Equity,42000,40000,1,,Equity,USD,,,0
+Statutory Reserve,Reserves and Retained Earnings,42100,42000,0,Equity,Equity,USD,Not Applicable,S1|S4,0
+General Reserve,Reserves and Retained Earnings,42110,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Capital Reserve,Reserves and Retained Earnings,42120,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Retained Earnings,Reserves and Retained Earnings,42200,42000,0,Equity,Equity,USD,Not Applicable,S1|S4,0
+Profit for the Current Period,Reserves and Retained Earnings,42210,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Prior Period Adjustments,Reserves and Retained Earnings,42220,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Revaluation Reserve on Premises,Reserves and Retained Earnings,42300,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Fair Value Reserve on Investments,Reserves and Retained Earnings,42310,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Foreign Currency Translation Reserve,Reserves and Retained Earnings,42320,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Proposed Dividend,Reserves and Retained Earnings,42410,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Interim Dividend Declared,Reserves and Retained Earnings,42420,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Income,,50000,,1,,Income,USD,,,0
+Income from Financing,Income,51000,50000,1,,Income,USD,,,0
+Murabaha Profit Income,Income from Financing,51100,51000,0,,Income,USD,Compliant,S2,0
+Ijarah Rental Income,Income from Financing,51200,51000,0,,Income,USD,Compliant,S2,0
+Ijarah Rental Income - Real Estate,Income from Financing,51210,51000,0,,Income,USD,Compliant,S2,0
+Ijarah Rental Income - Equipment,Income from Financing,51220,51000,0,,Income,USD,Compliant,S2,0
+Gain on Sale of Ijarah Assets,Income from Financing,51230,51000,0,,Income,USD,Compliant,S2,0
+Istisna Profit Income,Income from Financing,51300,51000,0,,Income,USD,Compliant,S2,0
+Diminishing Musharakah Profit Income,Income from Financing,51400,51000,0,,Income,USD,Compliant,S2,0
+Salam Profit Income,Income from Financing,51500,51000,0,,Income,USD,Compliant,S2,0
+Mudarabah Financing Income,Income from Financing,51600,51000,0,,Income,USD,Compliant,S2,0
+Musharakah Financing Income,Income from Financing,51700,51000,0,,Income,USD,Compliant,S2,0
+Recovery of Suspended Profit,Income from Financing,51900,51000,0,,Income,USD,Compliant,S2,0
+Profit on Staff Financing,Income from Financing,51910,51000,0,,Income,USD,Compliant,S2,0
+Income from Investments,Income,52000,50000,1,,Income,USD,,,0
+Sukuk Income,Income from Investments,52100,52000,0,,Income,USD,Compliant,S2,0
+Government Sukuk Income,Income from Investments,52110,52000,0,,Income,USD,Compliant,S2,0
+Corporate Sukuk Income,Income from Investments,52120,52000,0,,Income,USD,Compliant,S2,0
+Musharakah Income,Income from Investments,52200,52000,0,,Income,USD,Compliant,S2,0
+Mudarabah Investment Income,Income from Investments,52300,52000,0,,Income,USD,Compliant,S2,0
+Dividend Income,Income from Investments,52400,52000,0,,Income,USD,Compliant,S2,0
+Gain on Sale of Investments,Income from Investments,52500,52000,0,,Income,USD,Compliant,S2,0
+Fair Value Gain on Investments,Income from Investments,52600,52000,0,,Income,USD,Compliant,S2,0
+Income from Placements with Banks,Income from Investments,52700,52000,0,,Income,USD,Compliant,S2,0
+Rental Income from Investment Property,Income from Investments,52800,52000,0,,Income,USD,Compliant,S2,0
+Share of Profit of Associates,Income from Investments,52900,52000,0,,Income,USD,Not Applicable,S2,0
+Fees and Other Income,Income,53000,50000,1,,Income,USD,,,0
+Fee and Commission Income,Fees and Other Income,53100,53000,0,,Income,USD,Compliant,S2,0
+Account Maintenance Fees,Fees and Other Income,53110,53000,0,,Income,USD,Compliant,S2,0
+Letter of Credit Commission,Fees and Other Income,53120,53000,0,,Income,USD,Compliant,S2,0
+Guarantee Commission,Fees and Other Income,53130,53000,0,,Income,USD,Compliant,S2,0
+Remittance Fees,Fees and Other Income,53140,53000,0,,Income,USD,Compliant,S2,0
+Card Fees,Fees and Other Income,53150,53000,0,,Income,USD,Compliant,S2,0
+Financing Processing Fees,Fees and Other Income,53160,53000,0,,Income,USD,Compliant,S2,0
+Safe Deposit Locker Fees,Fees and Other Income,53170,53000,0,,Income,USD,Compliant,S2,0
+Mudarib Share of Profit,Fees and Other Income,53300,53000,0,,Income,USD,Compliant,S2,0
+Wakalah Fee Income,Fees and Other Income,53400,53000,0,,Income,USD,Compliant,S2,0
+Foreign Exchange Gain,Fees and Other Income,53500,53000,0,,Income,USD,Not Applicable,S2,0
+Gain on Disposal of Fixed Assets,Fees and Other Income,53600,53000,0,,Income,USD,Not Applicable,S2,0
+Miscellaneous Income,Fees and Other Income,53700,53000,0,,Income,USD,Not Applicable,S2,0
+Recovery of Written-Off Financing,Fees and Other Income,53800,53000,0,,Income,USD,Compliant,S2,0
+Income from Non-Compliant Sources,Fees and Other Income,53900,53000,0,,Income,USD,Non-Compliant Income,S2|S6,0
+Delay Charge Receipts for Charity,Fees and Other Income,53910,53000,0,,Income,USD,Non-Compliant Income,S2|S6,0
+Non-Compliant Income - Correspondent Balances,Fees and Other Income,53920,53000,0,,Income,USD,Non-Compliant Income,S2|S6,0
+Non-Compliant Income - Other,Fees and Other Income,53930,53000,0,,Income,USD,Non-Compliant Income,S2|S6,0
+Takaful Income,Income,54000,50000,1,,Income,USD,,,0
+Takaful Wakalah Fee Income,Takaful Income,54100,54000,0,,Income,USD,Compliant,S2,0
+Takaful Commission Income,Takaful Income,54200,54000,0,,Income,USD,Compliant,S2,0
+Expenses,,60000,,1,,Expense,USD,,,0
+Return to Investment Account Holders,Expenses,61000,60000,1,,Expense,USD,,,0
+Return on Unrestricted Investment Accounts,Return to Investment Account Holders,61100,61000,0,,Expense,USD,Compliant,S2,0
+Return on Mudarabah Savings Accounts,Return to Investment Account Holders,61110,61000,0,,Expense,USD,Compliant,S2,0
+Return on Mudarabah Term Accounts,Return to Investment Account Holders,61120,61000,0,,Expense,USD,Compliant,S2,0
+Return on Wakalah Investment Accounts,Return to Investment Account Holders,61130,61000,0,,Expense,USD,Compliant,S2,0
+Return on Corporate Pool Accounts,Return to Investment Account Holders,61140,61000,0,,Expense,USD,Compliant,S2,0
+Transfer to Profit Equalisation Reserve,Return to Investment Account Holders,61200,61000,0,,Expense,USD,Compliant,S2,0
+Transfer to Investment Risk Reserve,Return to Investment Account Holders,61300,61000,0,,Expense,USD,Compliant,S2,0
+Return on Sukuk Issued,Return to Investment Account Holders,61400,61000,0,,Expense,USD,Compliant,S2,0
+Return on Funding from Banks,Return to Investment Account Holders,61500,61000,0,,Expense,USD,Compliant,S2,0
+Operating Expenses,Expenses,62000,60000,1,,Expense,USD,,,0
+Staff Costs,Operating Expenses,62100,62000,0,,Expense,USD,Not Applicable,S2,0
+Salaries and Wages,Operating Expenses,62110,62000,0,,Expense,USD,Not Applicable,S2,0
+Staff Bonus,Operating Expenses,62120,62000,0,,Expense,USD,Not Applicable,S2,0
+Provident Fund Contribution,Operating Expenses,62130,62000,0,,Expense,USD,Not Applicable,S2,0
+Staff Gratuity Expense,Operating Expenses,62140,62000,0,,Expense,USD,Not Applicable,S2,0
+Staff Medical Costs,Operating Expenses,62150,62000,0,,Expense,USD,Not Applicable,S2,0
+Staff Training,Operating Expenses,62160,62000,0,,Expense,USD,Not Applicable,S2,0
+Premises Costs,Operating Expenses,62200,62000,0,,Expense,USD,Not Applicable,S2,0
+Rent,Operating Expenses,62210,62000,0,,Expense,USD,Not Applicable,S2,0
+Utilities,Operating Expenses,62220,62000,0,,Expense,USD,Not Applicable,S2,0
+Repairs and Maintenance,Operating Expenses,62230,62000,0,,Expense,USD,Not Applicable,S2,0
+Security Services,Operating Expenses,62240,62000,0,,Expense,USD,Not Applicable,S2,0
+Cleaning Services,Operating Expenses,62250,62000,0,,Expense,USD,Not Applicable,S2,0
+Premises Takaful Contribution,Operating Expenses,62260,62000,0,,Expense,USD,Not Applicable,S2,0
+Depreciation Expense,Operating Expenses,62300,62000,0,Depreciation,Expense,USD,Not Applicable,S2,0
+Amortisation of Intangibles,Operating Expenses,62310,62000,0,,Expense,USD,Not Applicable,S2,0
+Amortisation of Right-of-Use Assets,Operating Expenses,62320,62000,0,,Expense,USD,Not Applicable,S2,0
+Impairment of Premises,Operating Expenses,62330,62000,0,,Expense,USD,Not Applicable,S2,0
+Stationery and Printing,Operating Expenses,62410,62000,0,,Expense,USD,Not Applicable,S2,0
+Communication,Operating Expenses,62420,62000,0,,Expense,USD,Not Applicable,S2,0
+Postage and Courier,Operating Expenses,62430,62000,0,,Expense,USD,Not Applicable,S2,0
+Legal and Professional Fees,Operating Expenses,62440,62000,0,,Expense,USD,Not Applicable,S2,0
+Audit Fees,Operating Expenses,62450,62000,0,,Expense,USD,Not Applicable,S2,0
+Shariah Board Fees,Operating Expenses,62460,62000,0,,Expense,USD,Not Applicable,S2,0
+Shariah Audit and Review Costs,Operating Expenses,62470,62000,0,,Expense,USD,Not Applicable,S2,0
+Marketing and Advertising,Operating Expenses,62480,62000,0,,Expense,USD,Not Applicable,S2,0
+Travel and Conveyance,Operating Expenses,62490,62000,0,,Expense,USD,Not Applicable,S2,0
+Entertainment,Operating Expenses,62510,62000,0,,Expense,USD,Not Applicable,S2,0
+Software Licences and Support,Operating Expenses,62520,62000,0,,Expense,USD,Not Applicable,S2,0
+IT Services,Operating Expenses,62530,62000,0,,Expense,USD,Not Applicable,S2,0
+Subscriptions and Memberships,Operating Expenses,62540,62000,0,,Expense,USD,Not Applicable,S2,0
+Bank Charges,Operating Expenses,62550,62000,0,,Expense,USD,Not Applicable,S2,0
+Regulatory Fees,Operating Expenses,62560,62000,0,,Expense,USD,Not Applicable,S2,0
+Deposit Protection Contribution,Operating Expenses,62570,62000,0,,Expense,USD,Not Applicable,S2,0
+Directors Fees,Operating Expenses,62580,62000,0,,Expense,USD,Not Applicable,S2,0
+Foreign Exchange Loss,Operating Expenses,62800,62000,0,,Expense,USD,Not Applicable,S2,0
+Loss on Disposal of Fixed Assets,Operating Expenses,62810,62000,0,,Expense,USD,Not Applicable,S2,0
+Other Operating Expenses,Operating Expenses,62820,62000,0,,Expense,USD,Not Applicable,S2,0
+Regulatory Fines Paid,Operating Expenses,62830,62000,0,,Expense,USD,Not Applicable,S2,0
+Round Off,Operating Expenses,62900,62000,0,Round Off,Expense,USD,Not Applicable,S2,0
+Cost of Sales,Expenses,63000,60000,1,,Expense,USD,,,0
+Cost of Goods Sold,Cost of Sales,63100,63000,0,Cost of Goods Sold,Expense,USD,Not Applicable,S2,0
+Cost of Commodities Sold - Salam,Cost of Sales,63110,63000,0,,Expense,USD,Not Applicable,S2,0
+Commodity Storage Costs,Cost of Sales,63120,63000,0,,Expense,USD,Not Applicable,S2,0
+Commodity Transport Costs,Cost of Sales,63130,63000,0,,Expense,USD,Not Applicable,S2,0
+Stock Adjustment,Cost of Sales,63200,63000,0,Stock Adjustment,Expense,USD,Not Applicable,S2,0
+Commodity Write-Down,Cost of Sales,63210,63000,0,,Expense,USD,Not Applicable,S2,0
+Impairment,Expenses,64000,60000,1,,Expense,USD,,,0
+Impairment Charge on Financing,Impairment,64100,64000,0,,Expense,USD,Compliant,S2,0
+Impairment Charge on Investments,Impairment,64110,64000,0,,Expense,USD,Compliant,S2,0
+Impairment Charge on Ijarah Assets,Impairment,64120,64000,0,,Expense,USD,Compliant,S2,0
+Impairment Charge on Receivables,Impairment,64130,64000,0,,Expense,USD,Compliant,S2,0
+Direct Write-Off of Financing,Impairment,64140,64000,0,,Expense,USD,Compliant,S2,0
+Impairment on Repossessed Assets,Impairment,64150,64000,0,,Expense,USD,Compliant,S2,0
+Taxation,Expenses,65000,60000,1,,Expense,USD,,,0
+Income Tax Expense,Taxation,65100,65000,0,,Expense,USD,Not Applicable,S2,0
+Deferred Tax Expense,Taxation,65110,65000,0,,Expense,USD,Not Applicable,S2,0
+Prior Year Tax Adjustment,Taxation,65120,65000,0,,Expense,USD,Not Applicable,S2,0
+Withholding Tax Suffered,Taxation,65130,65000,0,,Expense,USD,Not Applicable,S2,0
+Funds and Memorandum,,70000,,1,,Liability,USD,,,0
+Zakah and Charity Fund,Funds and Memorandum,71000,70000,1,,Liability,USD,,,0
+Zakah Fund,Zakah and Charity Fund,71100,71000,0,,Liability,USD,Not Applicable,S1|S6,0
+Zakah Collected from Owners,Zakah and Charity Fund,71110,71000,0,,Liability,USD,Not Applicable,S6,0
+Zakah Collected from Customers,Zakah and Charity Fund,71120,71000,0,,Liability,USD,Not Applicable,S6,0
+Zakah Disbursed to Beneficiaries,Zakah and Charity Fund,71130,71000,0,,Liability,USD,Not Applicable,S6,0
+Charity Fund,Zakah and Charity Fund,71200,71000,0,,Liability,USD,Not Applicable,S1|S6,0
+Charity from Non-Compliant Income,Zakah and Charity Fund,71210,71000,0,,Liability,USD,Not Applicable,S6,0
+Charity from Delay Charges,Zakah and Charity Fund,71220,71000,0,,Liability,USD,Not Applicable,S6,0
+Charity from Voluntary Donations,Zakah and Charity Fund,71230,71000,0,,Liability,USD,Not Applicable,S6,0
+Charity Disbursed,Zakah and Charity Fund,71240,71000,0,,Liability,USD,Not Applicable,S6,0
+Restricted Investment Accounts,Funds and Memorandum,72000,70000,1,,Liability,USD,,,0
+Restricted Investment Accounts Under Management,Restricted Investment Accounts,72100,72000,0,,Liability,USD,Compliant,S5,0
+Restricted Mudarabah Pools,Restricted Investment Accounts,72110,72000,0,,Liability,USD,Compliant,S5,0
+Restricted Wakalah Portfolios,Restricted Investment Accounts,72120,72000,0,,Liability,USD,Compliant,S5,0
+Restricted Sukuk Portfolios,Restricted Investment Accounts,72130,72000,0,,Liability,USD,Compliant,S5,0
+Restricted Real Estate Funds,Restricted Investment Accounts,72140,72000,0,,Liability,USD,Compliant,S5,0
+Profit Payable to Restricted Account Holders,Restricted Investment Accounts,72210,72000,0,,Liability,USD,Compliant,S5,0
+Qard Fund,Funds and Memorandum,73000,70000,1,,Liability,USD,,,0
+Qard Hasan Fund,Qard Fund,73100,73000,0,,Liability,USD,Not Applicable,S1|S7,0
+Qard Fund - Funds from Owners,Qard Fund,73110,73000,0,,Liability,USD,Not Applicable,S7,0
+Qard Fund - Donations,Qard Fund,73120,73000,0,,Liability,USD,Not Applicable,S7,0
+Qard Hasan Disbursed - Individuals,Qard Fund,73130,73000,0,,Liability,USD,Not Applicable,S7,0
+Qard Hasan Disbursed - Small Business,Qard Fund,73140,73000,0,,Liability,USD,Not Applicable,S7,0
+Qard Hasan Repayments Received,Qard Fund,73150,73000,0,,Liability,USD,Not Applicable,S7,0
+Qard Hasan Written Off,Qard Fund,73160,73000,0,,Liability,USD,Not Applicable,S7,0

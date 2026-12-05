@@ -1,0 +1,43 @@
+new_account,new_account_name,debit,credit,source_old_accounts
+11100,Cash in Hand,450670536.00,0.00,1001
+11210,Statutory Reserve Balance with Central Bank,3200441583.00,0.00,1002
+11300,Balances with Banks,1800449861.00,0.00,1010
+12900,Allowance for Financing Losses,0.00,1700619299.00,1290
+13150,Advances to Suppliers,90611153.00,0.00,1520
+15510,Quoted Equity Investments,1200384195.00,0.00,1110
+16110,Land,1500343973.00,0.00,1400
+16120,Buildings,2200279931.00,0.00,1401
+16130,Furniture and Fixtures,380744599.00,0.00,1402
+16140,Computer Equipment,640652298.00,0.00,1404
+16150,Accumulated Depreciation on Premises,0.00,820761891.00,1409
+16160,Vehicles,260345483.00,0.00,1403
+16190,Intangible Assets - Software,310322813.00,0.00,1410
+17100,Prepayments,120800985.00,0.00,1510
+17170,Deferred Tax Asset,210420206.00,0.00,1530
+17190,Other Miscellaneous Assets,340234139.00,0.00,1590
+21100,Customer Current Accounts,0.00,18000642564.00,2001
+21180,Cashier Orders and Pay Orders Payable,0.00,410398872.00,2120
+21200,Trade Payables,0.00,260012249.00,2110
+21210,Staff Payables,0.00,140562442.00,2150
+23100,Provision for Taxation,0.00,520392594.00,2130
+23360,Unearned Fee Income,0.00,95757607.00,2140
+41100,Paid-up Capital,0.00,8000719556.00,3001
+42100,Statutory Reserve,0.00,1900905354.00,3002
+42200,Retained Earnings,0.00,2614820120.00,3003
+42300,Revaluation Reserve on Premises,0.00,650644520.00,3004
+52400,Dividend Income,0.00,85262354.00,4012
+52500,Gain on Sale of Investments,0.00,160120059.00,4013
+52800,Rental Income from Investment Property,0.00,45783586.00,4014
+53100,Fee and Commission Income,0.00,780498633.00,4010
+53500,Foreign Exchange Gain,0.00,420107426.00,4011
+53700,Miscellaneous Income,0.00,52937039.00,4090
+62110,Salaries and Wages,1450122931.00,0.00,5010
+62210,Rent,310809112.00,0.00,5011
+62220,Utilities,140413676.00,0.00,5012
+62300,Depreciation Expense,235307463.00,0.00,5013
+62440,Legal and Professional Fees,70191711.00,0.00,5015
+62480,Marketing and Advertising,110708959.00,0.00,5014
+62580,Directors Fees,12954309.00,0.00,5018
+62820,Other Operating Expenses,260439098.00,0.00,5090
+64100,Impairment Charge on Financing,380373234.00,0.00,5016
+65100,Income Tax Expense,520512096.00,0.00,5100

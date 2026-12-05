@@ -1,0 +1,73 @@
+old_code,old_name,action,new_account,new_account_name,suggested_target,suggested_target_name,reason,shariah_review
+1001,Cash in hand,map,11100,Cash in Hand,,,Cash in hand is the same thing in both charts.,No
+1002,Cash reserve with central bank,map,11210,Statutory Reserve Balance with Central Bank,,,Reserve held with the central bank.,No
+1010,Balances with other banks - current,map,11300,Balances with Banks,,,Current balances with other banks.,No
+1011,Balances with other banks - term deposits,exception,,,15610,Wakalah Placements with Banks,Placement at interest. An Islamic placement contract (for example Wakalah) must replace it.,Yes
+1020,Call money lending,exception,,,,,Interbank lending at interest. No direct Islamic equivalent.,Yes
+1100,Government treasury bills,exception,,,15440,Government Sukuk,Interest-bearing government paper. Government Sukuk is the likely replacement.,Yes
+1101,Government bonds (PIB),exception,,,15440,Government Sukuk,Interest-bearing government paper. Government Sukuk is the likely replacement.,Yes
+1110,Investment in listed shares,map,15510,Quoted Equity Investments,,,Listed shares. The holdings themselves must pass Shariah screening.,Yes
+1120,Investment in mutual fund units,exception,,,15710,Investments in Islamic Funds,Units in conventional funds. Only Shariah-compliant funds fit Investments in Islamic Funds.,Yes
+1200,Running finance,exception,,,12830,Running Musharakah - Working Capital,Interest-bearing running finance. Running Musharakah is the likely replacement.,Yes
+1201,Term loans,exception,,,12100,Murabaha Receivables,Interest-bearing term loans. Murabaha or another financing contract must replace them.,Yes
+1202,Consumer auto loans,exception,,,12100,Murabaha Receivables,Interest-bearing auto loans. Murabaha or Ijarah must replace them.,Yes
+1203,Housing loans,exception,,,12630,Diminishing Musharakah - Real Estate,Interest-bearing housing loans. Diminishing Musharakah is the likely replacement.,Yes
+1204,Staff loans,exception,,,12410,Qard Hasan - Staff,Staff loans. Qard Hasan - Staff fits only if no interest is charged.,Yes
+1205,Credit card receivables,exception,,,,,Card receivables carry interest or fees. The contract type must be decided.,Yes
+1290,Provision against loans,map,12900,Allowance for Financing Losses,,,Allowance follows the loans it covers. It moves with them when they are converted.,No
+1300,Bills discounted and purchased,exception,,,,,Discounting is interest-based. An Islamic alternative must be chosen.,Yes
+1400,Fixed assets - land,map,16110,Land,,,Land.,No
+1401,Fixed assets - buildings,map,16120,Buildings,,,Buildings.,No
+1402,Fixed assets - furniture and fittings,map,16130,Furniture and Fixtures,,,Furniture and fittings.,No
+1403,Fixed assets - vehicles,map,16160,Vehicles,,,Vehicles.,No
+1404,Fixed assets - computer equipment,map,16140,Computer Equipment,,,Computer equipment.,No
+1409,Accumulated depreciation,map,16150,Accumulated Depreciation on Premises,,,The old chart does not split depreciation by asset class. It goes to the general account; the split is a later task.,No
+1410,Intangible assets - software,map,16190,Intangible Assets - Software,,,Software.,No
+1500,Accrued mark-up receivable,exception,,,13120,Profit Receivable on Investments,Accrued mark-up is interest. It must not become profit receivable without a ruling.,Yes
+1510,Prepayments,map,17100,Prepayments,,,Prepayments.,No
+1520,Advances to suppliers,map,13150,Advances to Suppliers,,,Advances to suppliers.,No
+1530,Deferred tax asset,map,17170,Deferred Tax Asset,,,Deferred tax asset.,No
+1590,Other assets,map,17190,Other Miscellaneous Assets,,,Other assets go to the miscellaneous assets account.,No
+1598,Suspense - unreconciled items,exception,,,,,Unreconciled items. A person must clear them before anything is mapped.,No
+2001,Current deposits,map,21100,Customer Current Accounts,,,Customer current accounts.,No
+2002,Savings deposits,exception,,,21140,Wadiah Savings Accounts,Interest-bearing savings. The depositor contract (Wadiah or Mudarabah) must be chosen; Mudarabah savings sit in a different class.,Yes
+2003,Fixed deposits,exception,,,31120,Mudarabah Term Accounts - 3 Months,Interest-bearing fixed deposits. They must be split by term into Mudarabah term accounts.,Yes
+2004,Call deposits,exception,,,31160,Wakalah Investment Accounts - Unrestricted,Interest-bearing call deposits. The deposit contract must be chosen.,Yes
+2010,Borrowings from central bank,exception,,,22230,Due to Central Bank - Islamic Liquidity Facility,Borrowing from the central bank at interest. The replacement facility must be agreed.,Yes
+2011,Borrowings under repurchase agreements,exception,,,22220,Commodity Murabaha Funding from Banks,Repo borrowing at interest. No direct Islamic equivalent.,Yes
+2012,Subordinated debt (term finance certificates),exception,,,22320,Sukuk Payable - Subordinated,Subordinated debt at interest. A subordinated Sukuk would replace it.,Yes
+2100,Accrued mark-up payable,exception,,,31210,Accrued Profit Payable to Investment Account Holders,Accrued mark-up payable is interest. A ruling is needed on its treatment.,Yes
+2110,Accounts payable,map,21200,Trade Payables,,,Accounts payable.,No
+2120,Bills payable,map,21180,Cashier Orders and Pay Orders Payable,,,Bills payable are instruments such as pay orders.,No
+2130,Taxation payable,map,23100,Provision for Taxation,,,Tax payable.,No
+2140,Unearned commission,map,23360,Unearned Fee Income,,,Unearned commission.,No
+2150,Staff provident fund payable,map,21210,Staff Payables,,,Staff provident fund payable.,No
+2190,Other liabilities,exception,,,,,The new chart has no general other-liabilities account. The balance must be analysed first.,No
+2199,Suspense payable,exception,,,,,Suspense payable. A person must clear it before anything is mapped.,No
+3001,Share capital,map,41100,Paid-up Capital,,,Paid-up capital.,No
+3002,Statutory reserve,map,42100,Statutory Reserve,,,Statutory reserve.,No
+3003,Unappropriated profit,map,42200,Retained Earnings,,,Unappropriated profit becomes retained earnings.,No
+3004,Surplus on revaluation of assets,map,42300,Revaluation Reserve on Premises,,,Surplus on revaluation goes to the revaluation reserve.,No
+4001,Mark-up on loans and advances,exception,,,51100,Murabaha Profit Income,Mark-up on loans is interest. It must not become profit without a ruling.,Yes
+4002,Mark-up on investments,exception,,,52100,Sukuk Income,Mark-up on investments is interest. It must not become profit without a ruling.,Yes
+4003,Mark-up on placements with banks,exception,,,52700,Income from Placements with Banks,Mark-up on placements is interest. It must not become profit without a ruling.,Yes
+4010,Fee and commission income,map,53100,Fee and Commission Income,,,Fee and commission income.,No
+4011,Foreign exchange income,map,53500,Foreign Exchange Gain,,,Foreign exchange income.,No
+4012,Dividend income,map,52400,Dividend Income,,,"Dividends. The shares must pass screening, and any impure part is purified.",Yes
+4013,Gain on sale of securities,map,52500,Gain on Sale of Investments,,,Gain on sale of securities. Gains on interest-bearing securities need review.,Yes
+4014,Rental income,map,52800,Rental Income from Investment Property,,,Rent received on the bank's own property.,No
+4015,Penalty on late payment by customers,exception,,,53910,Delay Charge Receipts for Charity,Late-payment penalty. A ruling is needed; delay charges for charity is the likely home.,Yes
+4090,Other income,map,53700,Miscellaneous Income,,,Other income goes to miscellaneous income.,No
+5001,Mark-up on deposits,exception,,,61100,Return on Unrestricted Investment Accounts,Mark-up on deposits is interest. It must not become a profit return without a ruling.,Yes
+5002,Mark-up on borrowings,exception,,,61500,Return on Funding from Banks,Mark-up on borrowings is interest. It must not become a profit return without a ruling.,Yes
+5010,Salaries and allowances,map,62110,Salaries and Wages,,,Salaries.,No
+5011,Rent expense,map,62210,Rent,,,Rent.,No
+5012,Utilities,map,62220,Utilities,,,Utilities.,No
+5013,Depreciation,map,62300,Depreciation Expense,,,Depreciation.,No
+5014,Advertising,map,62480,Marketing and Advertising,,,Advertising.,No
+5015,Legal and professional fees,map,62440,Legal and Professional Fees,,,Legal and professional fees.,No
+5016,Provision charge for loans,map,64100,Impairment Charge on Financing,,,Impairment charge follows the loans it covers.,No
+5017,Insurance premium (conventional),exception,,,,,Conventional insurance premium. Takaful is the alternative; a decision is needed.,Yes
+5018,Directors fees,map,62580,Directors Fees,,,Directors fees.,No
+5090,Other operating expenses,map,62820,Other Operating Expenses,,,Other operating expenses.,No
+5100,Taxation expense,map,65100,Income Tax Expense,,,Income tax expense.,No

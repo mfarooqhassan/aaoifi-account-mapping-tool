@@ -1,0 +1,31 @@
+old_code,old_name,debit,credit,reason,suggested_target,suggested_target_name,shariah_review
+1011,Balances with other banks - term deposits,2500791159.00,0.00,Placement at interest. An Islamic placement contract (for example Wakalah) must replace it.,15610,Wakalah Placements with Banks,Yes
+1020,Call money lending,1500759482.00,0.00,Interbank lending at interest. No direct Islamic equivalent.,,,Yes
+1100,Government treasury bills,14000106500.00,0.00,Interest-bearing government paper. Government Sukuk is the likely replacement.,15440,Government Sukuk,Yes
+1101,Government bonds (PIB),9500069448.00,0.00,Interest-bearing government paper. Government Sukuk is the likely replacement.,15440,Government Sukuk,Yes
+1120,Investment in mutual fund units,600731762.00,0.00,Units in conventional funds. Only Shariah-compliant funds fit Investments in Islamic Funds.,15710,Investments in Islamic Funds,Yes
+1200,Running finance,22000485853.00,0.00,Interest-bearing running finance. Running Musharakah is the likely replacement.,12830,Running Musharakah - Working Capital,Yes
+1201,Term loans,18000393144.00,0.00,Interest-bearing term loans. Murabaha or another financing contract must replace them.,12100,Murabaha Receivables,Yes
+1202,Consumer auto loans,6500045802.00,0.00,Interest-bearing auto loans. Murabaha or Ijarah must replace them.,12100,Murabaha Receivables,Yes
+1203,Housing loans,4200637572.00,0.00,Interest-bearing housing loans. Diminishing Musharakah is the likely replacement.,12630,Diminishing Musharakah - Real Estate,Yes
+1204,Staff loans,900697340.00,0.00,Staff loans. Qard Hasan - Staff fits only if no interest is charged.,12410,Qard Hasan - Staff,Yes
+1205,Credit card receivables,700178353.00,0.00,Card receivables carry interest or fees. The contract type must be decided.,,,Yes
+1300,Bills discounted and purchased,2100361304.00,0.00,Discounting is interest-based. An Islamic alternative must be chosen.,,,Yes
+1500,Accrued mark-up receivable,1900496029.00,0.00,Accrued mark-up is interest. It must not become profit receivable without a ruling.,13120,Profit Receivable on Investments,Yes
+1598,Suspense - unreconciled items,12978898.00,0.00,Unreconciled items. A person must clear them before anything is mapped.,,,No
+2002,Savings deposits,0.00,30000088467.00,Interest-bearing savings. The depositor contract (Wadiah or Mudarabah) must be chosen; Mudarabah savings sit in a different class.,21140,Wadiah Savings Accounts,Yes
+2003,Fixed deposits,0.00,21000553699.00,Interest-bearing fixed deposits. They must be split by term into Mudarabah term accounts.,31120,Mudarabah Term Accounts - 3 Months,Yes
+2004,Call deposits,0.00,1500512238.00,Interest-bearing call deposits. The deposit contract must be chosen.,31160,Wakalah Investment Accounts - Unrestricted,Yes
+2010,Borrowings from central bank,0.00,2500147670.00,Borrowing from the central bank at interest. The replacement facility must be agreed.,22230,Due to Central Bank - Islamic Liquidity Facility,Yes
+2011,Borrowings under repurchase agreements,0.00,3000457841.00,Repo borrowing at interest. No direct Islamic equivalent.,22220,Commodity Murabaha Funding from Banks,Yes
+2012,Subordinated debt (term finance certificates),0.00,1800552438.00,Subordinated debt at interest. A subordinated Sukuk would replace it.,22320,Sukuk Payable - Subordinated,Yes
+2100,Accrued mark-up payable,0.00,1100258418.00,Accrued mark-up payable is interest. A ruling is needed on its treatment.,31210,Accrued Profit Payable to Investment Account Holders,Yes
+2190,Other liabilities,0.00,380953789.00,The new chart has no general other-liabilities account. The balance must be analysed first.,,,No
+2199,Suspense payable,0.00,0.00,Suspense payable. A person must clear it before anything is mapped.,,,No
+4001,Mark-up on loans and advances,0.00,4600528966.00,Mark-up on loans is interest. It must not become profit without a ruling.,51100,Murabaha Profit Income,Yes
+4002,Mark-up on investments,0.00,2600025771.00,Mark-up on investments is interest. It must not become profit without a ruling.,52100,Sukuk Income,Yes
+4003,Mark-up on placements with banks,0.00,310153127.00,Mark-up on placements is interest. It must not become profit without a ruling.,52700,Income from Placements with Banks,Yes
+4015,Penalty on late payment by customers,0.00,38134387.00,Late-payment penalty. A ruling is needed; delay charges for charity is the likely home.,53910,Delay Charge Receipts for Charity,Yes
+5001,Mark-up on deposits,4300479427.00,0.00,Mark-up on deposits is interest. It must not become a profit return without a ruling.,61100,Return on Unrestricted Investment Accounts,Yes
+5002,Mark-up on borrowings,520090995.00,0.00,Mark-up on borrowings is interest. It must not become a profit return without a ruling.,61500,Return on Funding from Banks,Yes
+5017,Insurance premium (conventional),55475564.00,0.00,Conventional insurance premium. Takaful is the alternative; a decision is needed.,,,Yes

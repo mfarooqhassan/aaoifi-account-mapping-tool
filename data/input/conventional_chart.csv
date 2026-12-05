@@ -1,0 +1,73 @@
+account_code,account_name,account_type,normal_balance
+1001,Cash in hand,Asset,Debit
+1002,Cash reserve with central bank,Asset,Debit
+1010,Balances with other banks - current,Asset,Debit
+1011,Balances with other banks - term deposits,Asset,Debit
+1020,Call money lending,Asset,Debit
+1100,Government treasury bills,Asset,Debit
+1101,Government bonds (PIB),Asset,Debit
+1110,Investment in listed shares,Asset,Debit
+1120,Investment in mutual fund units,Asset,Debit
+1200,Running finance,Asset,Debit
+1201,Term loans,Asset,Debit
+1202,Consumer auto loans,Asset,Debit
+1203,Housing loans,Asset,Debit
+1204,Staff loans,Asset,Debit
+1205,Credit card receivables,Asset,Debit
+1290,Provision against loans,Asset,Debit
+1300,Bills discounted and purchased,Asset,Debit
+1400,Fixed assets - land,Asset,Debit
+1401,Fixed assets - buildings,Asset,Debit
+1402,Fixed assets - furniture and fittings,Asset,Debit
+1403,Fixed assets - vehicles,Asset,Debit
+1404,Fixed assets - computer equipment,Asset,Debit
+1409,Accumulated depreciation,Asset,Debit
+1410,Intangible assets - software,Asset,Debit
+1500,Accrued mark-up receivable,Asset,Debit
+1510,Prepayments,Asset,Debit
+1520,Advances to suppliers,Asset,Debit
+1530,Deferred tax asset,Asset,Debit
+1590,Other assets,Asset,Debit
+1598,Suspense - unreconciled items,Asset,Debit
+2001,Current deposits,Liability,Credit
+2002,Savings deposits,Liability,Credit
+2003,Fixed deposits,Liability,Credit
+2004,Call deposits,Liability,Credit
+2010,Borrowings from central bank,Liability,Credit
+2011,Borrowings under repurchase agreements,Liability,Credit
+2012,Subordinated debt (term finance certificates),Liability,Credit
+2100,Accrued mark-up payable,Liability,Credit
+2110,Accounts payable,Liability,Credit
+2120,Bills payable,Liability,Credit
+2130,Taxation payable,Liability,Credit
+2140,Unearned commission,Liability,Credit
+2150,Staff provident fund payable,Liability,Credit
+2190,Other liabilities,Liability,Credit
+2199,Suspense payable,Liability,Credit
+3001,Share capital,Equity,Credit
+3002,Statutory reserve,Equity,Credit
+3003,Unappropriated profit,Equity,Credit
+3004,Surplus on revaluation of assets,Equity,Credit
+4001,Mark-up on loans and advances,Income,Credit
+4002,Mark-up on investments,Income,Credit
+4003,Mark-up on placements with banks,Income,Credit
+4010,Fee and commission income,Income,Credit
+4011,Foreign exchange income,Income,Credit
+4012,Dividend income,Income,Credit
+4013,Gain on sale of securities,Income,Credit
+4014,Rental income,Income,Credit
+4015,Penalty on late payment by customers,Income,Credit
+4090,Other income,Income,Credit
+5001,Mark-up on deposits,Expense,Debit
+5002,Mark-up on borrowings,Expense,Debit
+5010,Salaries and allowances,Expense,Debit
+5011,Rent expense,Expense,Debit
+5012,Utilities,Expense,Debit
+5013,Depreciation,Expense,Debit
+5014,Advertising,Expense,Debit
+5015,Legal and professional fees,Expense,Debit
+5016,Provision charge for loans,Expense,Debit
+5017,Insurance premium (conventional),Expense,Debit
+5018,Directors fees,Expense,Debit
+5090,Other operating expenses,Expense,Debit
+5100,Taxation expense,Expense,Debit

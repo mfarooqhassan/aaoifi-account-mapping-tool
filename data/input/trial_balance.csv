@@ -1,0 +1,73 @@
+account_code,account_name,debit,credit
+1001,Cash in hand,450670536,0
+1002,Cash reserve with central bank,3200441583,0
+1010,Balances with other banks - current,1800449861,0
+1011,Balances with other banks - term deposits,2500791159,0
+1020,Call money lending,1500759482,0
+1100,Government treasury bills,14000106500,0
+1101,Government bonds (PIB),9500069448,0
+1110,Investment in listed shares,1200384195,0
+1120,Investment in mutual fund units,600731762,0
+1200,Running finance,22000485853,0
+1201,Term loans,18000393144,0
+1202,Consumer auto loans,6500045802,0
+1203,Housing loans,4200637572,0
+1204,Staff loans,900697340,0
+1205,Credit card receivables,700178353,0
+1290,Provision against loans,0,1700619299
+1300,Bills discounted and purchased,2100361304,0
+1400,Fixed assets - land,1500343973,0
+1401,Fixed assets - buildings,2200279931,0
+1402,Fixed assets - furniture and fittings,380744599,0
+1403,Fixed assets - vehicles,260345483,0
+1404,Fixed assets - computer equipment,640652298,0
+1409,Accumulated depreciation,0,820761891
+1410,Intangible assets - software,310322813,0
+1500,Accrued mark-up receivable,1900496029,0
+1510,Prepayments,120800985,0
+1520,Advances to suppliers,90611153,0
+1530,Deferred tax asset,210420206,0
+1590,Other assets,340234139,0
+1598,Suspense - unreconciled items,12978898,0
+2001,Current deposits,0,18000642564
+2002,Savings deposits,0,30000088467
+2003,Fixed deposits,0,21000553699
+2004,Call deposits,0,1500512238
+2010,Borrowings from central bank,0,2500147670
+2011,Borrowings under repurchase agreements,0,3000457841
+2012,Subordinated debt (term finance certificates),0,1800552438
+2100,Accrued mark-up payable,0,1100258418
+2110,Accounts payable,0,260012249
+2120,Bills payable,0,410398872
+2130,Taxation payable,0,520392594
+2140,Unearned commission,0,95757607
+2150,Staff provident fund payable,0,140562442
+2190,Other liabilities,0,380953789
+2199,Suspense payable,0,0
+3001,Share capital,0,8000719556
+3002,Statutory reserve,0,1900905354
+3003,Unappropriated profit,0,2614820120
+3004,Surplus on revaluation of assets,0,650644520
+4001,Mark-up on loans and advances,0,4600528966
+4002,Mark-up on investments,0,2600025771
+4003,Mark-up on placements with banks,0,310153127
+4010,Fee and commission income,0,780498633
+4011,Foreign exchange income,0,420107426
+4012,Dividend income,0,85262354
+4013,Gain on sale of securities,0,160120059
+4014,Rental income,0,45783586
+4015,Penalty on late payment by customers,0,38134387
+4090,Other income,0,52937039
+5001,Mark-up on deposits,4300479427,0
+5002,Mark-up on borrowings,520090995,0
+5010,Salaries and allowances,1450122931,0
+5011,Rent expense,310809112,0
+5012,Utilities,140413676,0
+5013,Depreciation,235307463,0
+5014,Advertising,110708959,0
+5015,Legal and professional fees,70191711,0
+5016,Provision charge for loans,380373234,0
+5017,Insurance premium (conventional),55475564,0
+5018,Directors fees,12954309,0
+5090,Other operating expenses,260439098,0
+5100,Taxation expense,520512096,0
