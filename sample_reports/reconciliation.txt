@@ -1,0 +1,6 @@
+RECONCILIATION
+
+[PASS] Old trial balance balances: debits 105,493,312,976.00 credits 105,493,312,976.00
+[PASS] Every old account mapped or held aside, none dropped: 42 mapped + 30 held = 72 accounts
+[PASS] Mapped difference equals minus the held-aside net: mapped net -20,462,411,821.00 held net 20,462,411,821.00
+[PASS] Mapped plus held aside balance together: sum 0.00
